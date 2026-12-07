@@ -15,6 +15,8 @@
         <th>Duración</th>
     </tr>
     <?php foreach ($canciones as $c): ?>
+        // con el foreach recorremos el array de canciones y por cada canción $c, 
+        // mostramos sus datos en una fila de la tabla.
     <tr>
         <td><?= htmlspecialchars($c['titulo']) ?></td>
         <td><?= htmlspecialchars($c['artista']) ?></td>
